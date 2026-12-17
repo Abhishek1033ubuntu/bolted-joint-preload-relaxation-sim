@@ -8,7 +8,7 @@
 
 **Bolted Joint Preload Relaxation Under Thermal & Vibrational Cycling: Materials Discovery, Tiered Mitigation & Simulation Study**
 
-* **Author:** Abhishek Singh
+* **Author:** Abhishek Singh 9414 9122 9013  
 * **Location:** Madhya Pradesh, India
 * **Contact:** abhishek1033@gmail.com | abhishek.s@live.in
 * **ORCID:** https://orcid.org/0009-0004-6913-096X
