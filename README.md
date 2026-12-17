@@ -25,6 +25,10 @@ Because specialty alloys and engineered surface systems carry significant materi
 
 ---
 
+![Bolted Joint Preload Relaxation & Challenge Mitigation System](docs/figures/system_overview.png)
+
+---
+
 ## 2. Original Case & Case-Study-Specific Challenge
 
 ### Original Case Premise
@@ -165,13 +169,17 @@ Python (`NumPy` / `SciPy`) simulations across all three tiers evaluate baseline 
 
 ## 9. Repository Layout & MIT License
 
-```text
+```
 bolted-joint-preload-relaxation-sim/
 ├── README.md
 ├── LICENSE
 ├── sim_bolted_joint_tiers.py
 ├── tier2_temp_sweep.png
-└── tier3_temp_and_curves.png
+├── tier3_temp_and_curves.png
+└── docs/
+    ├── Companion_Technical_Appendix.md
+    └── figures/
+        └── system_overview.png
 ```
 
 ### LICENSE (MIT)
