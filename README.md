@@ -5,7 +5,7 @@
 [![Numerics: NumPy & SciPy](https://img.shields.io/badge/Numerics-NumPy%20%7C%20SciPy-013243.svg)](https://scipy.org/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39.svg)](https://orcid.org/0009-0004-6913-096X)
 [![AI Collaboration: Google Gemini](https://img.shields.io/badge/AI%20Collaboration-Google%20Gemini-8E75B2.svg)](https://gemini.google.com/)  
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25340030-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25340030)    
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25340030-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25340030)      
 
 **Bolted Joint Preload Relaxation Under Thermal & Vibrational Cycling: Materials Discovery, Tiered Mitigation & Simulation Study**
 
